@@ -4,17 +4,17 @@ Experiments in machine learning for satellite imagery: land-cover classification
 
 ## Projects
 
-| Notebook | Question | Data | Methods |
-| --- | --- | --- | --- |
-| [EuroSAT RGB classifiers](notebooks/01_EuroSAT_RGB_Classifiers.ipynb) | How well can RGB imagery identify land cover? | EuroSAT Sentinel-2 RGB tiles | Logistic regression, random forest, k-means, small CNN, transfer learning with ResNet-18 |
-| [EuroSAT multispectral bands](notebooks/02_EuroSAT_Multispectral_Bands.ipynb) | What do additional spectral bands contribute? | EuroSAT 13-band imagery | Spectral indices, band importance, random forest, CNN |
-| [Sentinel-1 flood mapping](notebooks/03_Sentinel1_Flood_Mapping_SAR.ipynb) | Can radar and optical data delineate water? | Sen1Floods11 | Thresholding, random forest, U-Net |
+| Notebook | Question | Data | Methods | Run |
+| --- | --- | --- | --- | --- |
+| [EuroSAT RGB classifiers](notebooks/01_EuroSAT_RGB_Classifiers.ipynb) | How well can RGB imagery identify land cover? | EuroSAT Sentinel-2 RGB tiles | Logistic regression, random forest, k-means, small CNN, transfer learning with ResNet-18 | [Open in Colab](https://colab.research.google.com/github/reza-da/earth-observation-ai-lab/blob/main/notebooks/01_EuroSAT_RGB_Classifiers.ipynb) |
+| [EuroSAT multispectral bands](notebooks/02_EuroSAT_Multispectral_Bands.ipynb) | What do additional spectral bands contribute? | EuroSAT 13-band imagery | Spectral indices, band importance, random forest, CNN | [Open in Colab](https://colab.research.google.com/github/reza-da/earth-observation-ai-lab/blob/main/notebooks/02_EuroSAT_Multispectral_Bands.ipynb) |
+| [Sentinel-1 flood mapping](notebooks/03_Sentinel1_Flood_Mapping_SAR.ipynb) | Can radar and optical data delineate water? | Sen1Floods11 | Thresholding, random forest, U-Net | [Open in Colab](https://colab.research.google.com/github/reza-da/earth-observation-ai-lab/blob/main/notebooks/03_Sentinel1_Flood_Mapping_SAR.ipynb) |
 
 The notebooks fetch their own public datasets. Large datasets are not stored in this repository.
 
 ## Run the notebooks
 
-Open a notebook in Google Colab with **File → Open notebook → GitHub**, paste this repository's URL after it is published, and select the notebook. Choose **Runtime → Run all**. For the optional ResNet-18 experiment, select a GPU in **Runtime → Change runtime type** if available. Download the generated figures from the final cell.
+Use an **Open in Colab** link above, then choose **Runtime → Run all**. For the optional ResNet-18 experiment, select a GPU in **Runtime → Change runtime type** if available. Download the generated figures from the final cell.
 
 For local use, install Python and the packages imported by the notebooks: PyTorch, torchvision, scikit-learn, SciPy, NumPy, Pillow, Matplotlib, scikit-image, rasterio, and tifffile. Open the notebooks in Jupyter. Some notebooks download large datasets; the multispectral archive is about 2 GB.
 
