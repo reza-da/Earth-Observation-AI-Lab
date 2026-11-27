@@ -18,9 +18,9 @@ Open a notebook in Google Colab with **File → Open notebook → GitHub**, past
 
 For local use, install Python and the packages imported by the notebooks: PyTorch, torchvision, scikit-learn, SciPy, NumPy, Pillow, Matplotlib, scikit-image, rasterio, and tifffile. Open the notebooks in Jupyter. Some notebooks download large datasets; the multispectral archive is about 2 GB.
 
-## Notebook 1 baseline
+## Notebook 1 results
 
-The [baseline record](results/notebook1_baseline/README.md) documents one run of the published notebook. Its test accuracies were 71.2% for logistic regression, 77.9% for random forest, 32.0% for k-means, 62.1% for the small CNN, and 96.4% for pre-trained ResNet-18. These are observations from one run, not guaranteed performance. The baseline figures are included for comparison.
+The [baseline record](results/notebook1_baseline/README.md) documents the first run of the published notebook. The [second run](results/notebook1_try2/README.md) records the user's edited notebook with 2,000 images per class, a wider CNN, stronger dropout, and a lower learning rate for ResNet-18. The small CNN scored 80.6% in the second run, compared with 62.1% in the first. These are observations from different sampled test sets, so the difference cannot be attributed to a single change. Figures for both runs are included.
 
 ## Experiment protocol
 
@@ -36,4 +36,4 @@ The notebooks originate from [VithurshanSuthakar/esse4360-ai-notebooks](https://
 
 ## Status
 
-The notebook files in this prepared project are the published source versions. The user's edited Colab notebook has not yet been supplied, so its changes and any new-run results are not represented here.
+Notebook 1 is the user's executed Colab copy. Notebooks 2 and 3 remain the published source versions. The exported notebook records the second run's outputs; the figures in `results/` make the comparison easy to inspect.
