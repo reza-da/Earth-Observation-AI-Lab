@@ -1,0 +1,14 @@
+# Downloaded data and generated figures
+data/
+figures/
+*.zip
+
+# Python and Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Local files
+.DS_Store
+Thumbs.db
